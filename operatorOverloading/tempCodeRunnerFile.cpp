@@ -1,0 +1,1 @@
+cout<<m3.price;
